@@ -191,3 +191,9 @@ mouse-polling-latency/
 - usbmon capture to measure timing inside the USB driver stack, not just at the input-subsystem boundary.
 - Interleave capture order across conditions so time in the session isn't tied to condition.
 - An open-firmware dev board (nRF52840 + PMW3360 or similar) to measure device-side timing directly, the half of the problem this project does not touch.
+
+## License
+
+- **Code:** the [MIT License](LICENSE). It also covers the documentation and figures.
+- **Data:** the captures in `data/raw/` and `data/rejected/` use the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). If you use the data, credit Craz33matt and link to this repository.
+- **Exception:** the Linux kernel build system generated `kernel/config.txt` from the Microsoft WSL2 kernel source. The licenses above do not cover that file. The Linux kernel uses GPL-2.0.
